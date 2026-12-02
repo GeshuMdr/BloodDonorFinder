@@ -42,3 +42,5 @@
 9. Kayastha, B., KC, H., Lakhe, D., Pradhan, R. and Sainju, S. (2022) 'Evaluation of Knowledge, Attitude and Practice regarding Blood Donation among Bachelor Level Students in Kathmandu', *Janaki Medical College Journal of Medical Sciences*, 10(1), pp. 46–54. Available at: https://nepjol.info/index.php/JMCJMS/article/view/44637/33630.
 
 10. Neupane, P., Jha, J.P., Amgain, K. and Nepal, R. (2021) 'Knowledge, attitude and practice of blood donation among health science students at Kathmandu: A cross-sectional study', *Nepal Medical Journal*, 4(2), pp. 75–79. Available at: https://doi.org/10.37080/nmj.215.
+
+11. Singh, S., Rijal, T.D. and Katwal, B. (2023) 'Blood donor’s knowledge, attitude and practice towards blood donation among voluntary blood donors at Nepal Red Cross Society Central Blood Transfusion Service Centre', *Journal of Nepalgunj Medical College*, 21(2), pp. 5–9. Available at: https://nepjol.info/index.php/JNGMC/article/view/62714.
