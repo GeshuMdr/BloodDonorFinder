@@ -24,3 +24,6 @@
 
 
 3. Parikh, S., Kathiria, P., Vaghela, Y., Shah, H. and Dholakiya, D. (2014) 'A Geo-Location based Mobile Service that Dynamically Locates and Notifies the Nearest Blood Donors for Blood Donation during Medical Emergencies', *International Journal of Computer Applications*, 88(3), pp. 33–39. Available at: https://doi.org/10.5120/15335-3669.
+
+
+4. Ouhbi, S., Fernández-Alemán, J.L., Toval, A., Idri, A. and Rivera Pozo, J. (2015) 'Free Blood Donation Mobile Applications', *Journal of Medical Systems*, 39(5), Article 52. Available at: https://doi.org/10.1007/s10916-015-0228-0.
