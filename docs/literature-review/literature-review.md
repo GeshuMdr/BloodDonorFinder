@@ -55,8 +55,15 @@ Yuan et al. (2016) sought to assess the level of interest that blood donors have
 
 
 
-### Paper 6: Preferences and Features of a Blood Donation Smartphone App: A Multicenter Mixed-Methods Study in Riyadh, Saudi Arabia (Batis and Albarrak, 2021)
 
-Paper 7: Donor and Centre Preferred Features of an App for Blood Donation- A multi-centre, mixed Methods Study in Riyadh Saudi Arabia (Batis and Albarrak, 2021)
+### Paper 7: Donor and Centre Preferred Features of an App for Blood Donation- A multi-centre, mixed Methods Study in Riyadh Saudi Arabia (Batis and Albarrak, 2021)
 
 Batis and Albarrak (2021) investigated the preferred features for a smartphone app for both blood donors and centre personnel. Mixed methods were utilised including questionnaire and interview data. In total 418 questionnaires were given out to blood donors and 383 were completed by those from 4 centres in Riyadh Saudi Arabia. In addition, 12 centre personnel were interviewed. It was found that 70.8% of donors thought that a feature allowing people to ask for blood was either useful or highly useful and 67.8% felt that being able to view a centre on a map was useful or highly useful. Privacy and excessive alerts were issues raised by donors. Staff emphasised the value of providing information, screening for suitability to donate and mapping alongside alert functionality. However, as the research was undertaken at only 4 centres in Saudi Arabia, the results may not be generalisable to blood donors in other countries. This is pertinent to our Blood Donor Finder project as it highlights what features could be added to enhance and improve a blood donation system. Our system will provide an alert function, mapping functionality to search for donors, donor data handling and alerts. We will also take into account issues relating to privacy and the requirements of Nepalese people.
+
+
+
+
+### Paper 8: Blood Transfusion Services in Nepal: An Overview (Paudel and Nepal, 2026)
+
+
+This paper summarises the current state of Nepal’s blood transfusion services (Paudel and Nepal, 2026). It outlines how blood is donated, analysed and then stored and distributed by both the Nepal Red Cross Society and hospitals. Topics investigated include Nepal’s donation system, together with its blood centres and transfusion services. The study describes there being 121 blood centres and these are present in 76 districts. Furthermore, it states that the Nepal Red Cross Society is responsible for almost 90% of Nepal’s blood transfusion services. Nationally, in 2023, 262,439 whole blood donations were made and 344,933 blood components were distributed. Issues were also identified including high demand for blood, poor facilities, insufficient skilled personnel and absence of national blood transfusion policies. In addition, there was a lack of knowledge concerning the application of computerised data management within blood centres. Nevertheless, unlike the aim of this thesis which is to create and/or evaluate a digital method to locate blood donors, this research simply aims to provide an overview of Nepal’s blood transfusion services. As such, this is very pertinent to our work as it delivers valuable details regarding Nepal’s current blood transfusion services and issues faced. Our system will seek to enhance donor access via searching for donors according to both their blood group and district, responding to urgent blood needs and managing donor data in a central location.
