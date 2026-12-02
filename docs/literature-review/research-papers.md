@@ -33,3 +33,6 @@
 
 
 6. Yuan, S., Chang, S., Uyeno, K., Almquist, G. and Wang, S. (2016) 'Blood donation mobile applications: Are donors ready?', *Transfusion*, 56(3), pp. 614–621. Available at: https://doi.org/10.1111/trf.13387.
+
+
+7. Batis, A.A. and Albarrak, A. (2021) 'Preferences and features of a blood donation smartphone app: A multicenter mixed-methods study in Riyadh, Saudi Arabia', *Computer Methods and Programs in Biomedicine Update*, 1, Article 100005. Available at: https://doi.org/10.1016/j.cmpbup.2021.100005.
