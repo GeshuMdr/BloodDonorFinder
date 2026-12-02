@@ -27,3 +27,6 @@
 
 
 4. Ouhbi, S., Fernández-Alemán, J.L., Toval, A., Idri, A. and Rivera Pozo, J. (2015) 'Free Blood Donation Mobile Applications', *Journal of Medical Systems*, 39(5), Article 52. Available at: https://doi.org/10.1007/s10916-015-0228-0.
+
+
+5. Ouhbi, S., Fernández-Alemán, J.L., Pozo, J.R., El Bajta, M., Toval, A. and Idri, A. (2015) 'Compliance of Blood Donation Apps with Mobile OS Usability Guidelines', *Journal of Medical Systems*, 39(6), Article 63. Available at: https://doi.org/10.1007/s10916-015-0243-1.
