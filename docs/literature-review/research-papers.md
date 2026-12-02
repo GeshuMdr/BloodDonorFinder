@@ -23,3 +23,4 @@
 2. Iparraguirre-Villanueva, O., Sierra-Liñan, F. and Cabanillas-Carbonell, M. (2022) 'Location-based Mobile Application for Blood Donor Search', *International Journal of Advanced Computer Science and Applications*, 13(4), pp. 154–161. Available at: https://doi.org/10.14569/IJACSA.2022.0130418.
 
 
+3. Parikh, S., Kathiria, P., Vaghela, Y., Shah, H. and Dholakiya, D. (2014) 'A Geo-Location based Mobile Service that Dynamically Locates and Notifies the Nearest Blood Donors for Blood Donation during Medical Emergencies', *International Journal of Computer Applications*, 88(3), pp. 33–39. Available at: https://doi.org/10.5120/15335-3669.

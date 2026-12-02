@@ -13,3 +13,11 @@ A limitation of the study is that the survey participants were mostly connected 
 ### Comparison of Paper 2 with Blood Donor Finder
 
 The study by Iparraguirre‑Villanueva and colleagues (2022) uses location to help people locate nearby blood donors. Blood Donor Finder will do a thing, letting users search for donors by blood group and location. Both Blood Donor Finder and the study want to cut the time it takes to find donors, in emergencies. The study created an Android app for people in Peru,. Blood Donor Finder will be a web system for Nepal. Our project will focus on districts and will include emergency blood requests, donor registration and administrator management. These features will make Blood Donor Finder fit the context better and give a single place for people to find blood donors.
+
+
+
+### Comparison of Paper 3
+Paper 3 – Blood Donor Finder
+
+A system was designed by Parikh et al., (2014), enabling individuals to locate blood donors in real time based on their geographical position and mobile phone network. This is comparable to Blood Donor Finder which will include functionality to search for donors by both blood type and area. As with the research, our system aims to efficiently identify donors during a crisis so that relevant people can then be matched to those who require blood. Unlike the research though, our system is intended to be a web-based platform constructed using Laravel and MySQL. Nepal will be the key area of interest for our project, alongside functionality including donor area searching, raising emergency blood needs, donor and manager sign-up. Donor confidentiality will also be addressed and managed by determining when and in what manner information regarding donors’ geographical position and personal details should be disseminated.
+
