@@ -38,3 +38,5 @@
 7. Batis, A.A. and Albarrak, A. (2021) 'Preferences and features of a blood donation smartphone app: A multicenter mixed-methods study in Riyadh, Saudi Arabia', *Computer Methods and Programs in Biomedicine Update*, 1, Article 100005. Available at: https://doi.org/10.1016/j.cmpbup.2021.100005.
 
 8. Paudel, P. and Nepal, B. (2026) 'Blood transfusion services in Nepal: An overview', *Asian Journal of Transfusion Science*, 20(1), pp. 184–188. Available at: https://doi.org/10.4103/ajts.ajts_173_24.
+
+9. Kayastha, B., KC, H., Lakhe, D., Pradhan, R. and Sainju, S. (2022) 'Evaluation of Knowledge, Attitude and Practice regarding Blood Donation among Bachelor Level Students in Kathmandu', *Janaki Medical College Journal of Medical Sciences*, 10(1), pp. 46–54. Available at: https://nepjol.info/index.php/JMCJMS/article/view/44637/33630.
