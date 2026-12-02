@@ -30,3 +30,6 @@
 
 
 5. Ouhbi, S., Fernández-Alemán, J.L., Pozo, J.R., El Bajta, M., Toval, A. and Idri, A. (2015) 'Compliance of Blood Donation Apps with Mobile OS Usability Guidelines', *Journal of Medical Systems*, 39(6), Article 63. Available at: https://doi.org/10.1007/s10916-015-0243-1.
+
+
+6. Yuan, S., Chang, S., Uyeno, K., Almquist, G. and Wang, S. (2016) 'Blood donation mobile applications: Are donors ready?', *Transfusion*, 56(3), pp. 614–621. Available at: https://doi.org/10.1111/trf.13387.
