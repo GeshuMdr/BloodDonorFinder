@@ -1,0 +1,25 @@
+# Blood Donor Finder – Research Paper Collection
+
+## Paper 1
+
+**Title:** Mobile Applications for Encouraging Blood Donation: A Systematic Review and Case Study
+
+**Authors:** Li, L., Valero, M., Keyser, R., Ukuku, A.M. and Zheng, D.
+
+**Year:** 2023
+
+**Journal:** Digital Health, Volume 9
+
+**DOI:** https://doi.org/10.1177/20552076231203603
+
+**Full paper:** https://pmc.ncbi.nlm.nih.gov/articles/PMC10563464/
+
+**Research area:** Mobile blood donation applications, donor searching, donor recruitment and retention.
+
+**Status:** Reviewed and summarised.
+
+
+##paper 2
+2. Iparraguirre-Villanueva, O., Sierra-Liñan, F. and Cabanillas-Carbonell, M. (2022) 'Location-based Mobile Application for Blood Donor Search', *International Journal of Advanced Computer Science and Applications*, 13(4), pp. 154–161. Available at: https://doi.org/10.14569/IJACSA.2022.0130418.
+
+
