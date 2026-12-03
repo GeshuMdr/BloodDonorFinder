@@ -55,3 +55,6 @@
 15. Niklas, N., Loimayr, C., Lenz, J., Süßner, S., Schuster, G., Jungwirth, D., Watzinger, W. and Federsel, S. (2023) 'The impact of digital transformation on blood donation and donor characteristics', *Transfusion Medicine and Hemotherapy*, 50(6), pp. 531–538. Available at: https://doi.org/10.1159/000530270.
 
 16. Kamble, V., Chaudhari, G. and Thakur, P. (2024) 'Location Based Blood Donor Finding System', *International Journal for Research in Applied Science and Engineering Technology*, 12(6). Available at: https://doi.org/10.22214/ijraset.2024.63514.
+
+
+17. Rahaman, H., Khan, M.A., Alam, I., Alam, K., Mondal, S. and Khan, A. (2021) 'Development of Application to Find A Nearby Live Blood Donor Using the Updated Location e-Information', *International Journal of Electrical Engineering and Applied Sciences*, 4(1), pp. 17–22. Available at: https://ijeeas.utem.edu.my/ijeeas/article/view/6061.
