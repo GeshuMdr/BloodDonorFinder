@@ -51,3 +51,5 @@
 13. Teli, B., Rijal, D., GC, S., Khanal, A. and Singh, A.K. (2026) 'Knowledge, attitude, and practice on blood donation among undergraduate first-year engineering students in Nepal', *PLOS ONE*, 21(5), e0349219. Available at: https://doi.org/10.1371/journal.pone.0349219.
 
 14. Elakya, R., Dhanam, M., Hemnaath, B., Dhanalakshmi, R., Gayathri, M. and Humaira Begum, I. (2022) 'Blood Donor Management System – An Android Based Model and Implementation', *2022 Third International Conference on Intelligent Computing Instrumentation and Control Technologies (ICICICT)*, pp. 607–614. IEEE. Available at: https://doi.org/10.1109/ICICICT54557.2022.9917630.
+
+15. Niklas, N., Loimayr, C., Lenz, J., Süßner, S., Schuster, G., Jungwirth, D., Watzinger, W. and Federsel, S. (2023) 'The impact of digital transformation on blood donation and donor characteristics', *Transfusion Medicine and Hemotherapy*, 50(6), pp. 531–538. Available at: https://doi.org/10.1159/000530270.
