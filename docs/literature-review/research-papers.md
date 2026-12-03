@@ -53,3 +53,5 @@
 14. Elakya, R., Dhanam, M., Hemnaath, B., Dhanalakshmi, R., Gayathri, M. and Humaira Begum, I. (2022) 'Blood Donor Management System – An Android Based Model and Implementation', *2022 Third International Conference on Intelligent Computing Instrumentation and Control Technologies (ICICICT)*, pp. 607–614. IEEE. Available at: https://doi.org/10.1109/ICICICT54557.2022.9917630.
 
 15. Niklas, N., Loimayr, C., Lenz, J., Süßner, S., Schuster, G., Jungwirth, D., Watzinger, W. and Federsel, S. (2023) 'The impact of digital transformation on blood donation and donor characteristics', *Transfusion Medicine and Hemotherapy*, 50(6), pp. 531–538. Available at: https://doi.org/10.1159/000530270.
+
+16. Kamble, V., Chaudhari, G. and Thakur, P. (2024) 'Location Based Blood Donor Finding System', *International Journal for Research in Applied Science and Engineering Technology*, 12(6). Available at: https://doi.org/10.22214/ijraset.2024.63514.
