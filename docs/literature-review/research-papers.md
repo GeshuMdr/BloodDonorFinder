@@ -46,3 +46,6 @@
 11. Singh, S., Rijal, T.D. and Katwal, B. (2023) 'Blood donor’s knowledge, attitude and practice towards blood donation among voluntary blood donors at Nepal Red Cross Society Central Blood Transfusion Service Centre', *Journal of Nepalgunj Medical College*, 21(2), pp. 5–9. Available at: https://nepjol.info/index.php/JNGMC/article/view/62714.
 
 12. Muraw, D., Adhikari, N., Joshi, P.N. and Joshi, D.R. (2026) 'Knowledge, attitude and practice toward blood donation and associated factors among college students in Jumla, Nepal', *Discover Public Health*, 23, Article 1432. Available at: https://doi.org/10.1186/s12982-026-02862-6.
+
+
+13. Teli, B., Rijal, D., GC, S., Khanal, A. and Singh, A.K. (2026) 'Knowledge, attitude, and practice on blood donation among undergraduate first-year engineering students in Nepal', *PLOS ONE*, 21(5), e0349219. Available at: https://doi.org/10.1371/journal.pone.0349219.
