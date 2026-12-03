@@ -62,3 +62,5 @@
 18. Shashikala, B.M., Pushpalatha, M.P. and Vijaya, B. (2018) 'Web Based Blood Donation Management System (BDMS) and Notifications', in *Cognitive Computing and Information Processing*. Communications in Computer and Information Science, 801, pp. 118–129. Singapore: Springer. Available at: https://doi.org/10.1007/978-981-10-9059-2_12.
 
 19. Nandini, B.M., Sharmila, B.S., Samantri, A., Darshan, G., Bhat, K. and Nagarjun, C. (2025) 'BloodConnect: Proximity Based Blood Donation Network with Real-Time Alerts and Tracking', *Journal of Scientific and Industrial Research*, 84(12), pp. 1291–1300. Available at: https://doi.org/10.56042/jsir.v84i12.20668.
+
+20. Nwaukwa, J.C., Isok, E.C., Adaora, I.M. and Izegbu, I. (2023) 'Blood Donation Management System using K-Nearest Neighbor', *Journal of Applied Computer Science & Mathematics*, 17(2), pp. 14–20. Available at: https://doi.org/10.4316/JACSM.202302002.
