@@ -58,3 +58,5 @@
 
 
 17. Rahaman, H., Khan, M.A., Alam, I., Alam, K., Mondal, S. and Khan, A. (2021) 'Development of Application to Find A Nearby Live Blood Donor Using the Updated Location e-Information', *International Journal of Electrical Engineering and Applied Sciences*, 4(1), pp. 17–22. Available at: https://ijeeas.utem.edu.my/ijeeas/article/view/6061.
+
+18. Shashikala, B.M., Pushpalatha, M.P. and Vijaya, B. (2018) 'Web Based Blood Donation Management System (BDMS) and Notifications', in *Cognitive Computing and Information Processing*. Communications in Computer and Information Science, 801, pp. 118–129. Singapore: Springer. Available at: https://doi.org/10.1007/978-981-10-9059-2_12.
