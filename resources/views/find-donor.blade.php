@@ -102,26 +102,57 @@
         }
 
         .donor-card {
-            border: 1px solid #eee;
+            border: 1px solid #f1dfe2;
             border-left: 5px solid #cf263d;
-            border-radius: 9px;
-            padding: 20px;
+            border-radius: 12px;
+            padding: 22px;
             margin-bottom: 18px;
-            background: #fffafa;
+            background: #ffffff;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .donor-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 7px 18px rgba(0, 0, 0, 0.08);
         }
 
         .donor-card h3 {
-            margin-bottom: 12px;
+            margin-bottom: 14px;
+            color: #292929;
+            font-size: 20px;
         }
 
         .donor-card p {
-            margin: 8px 0;
+            margin: 10px 0;
             color: #555;
+            line-height: 1.5;
         }
 
         .blood {
-            color: #cf263d;
+            display: inline-block;
+            color: #ffffff;
+            background: #cf263d;
             font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 20px;
+            margin-left: 5px;
+        }
+
+        .clear-search {
+            display: inline-block;
+            margin-left: 10px;
+            padding: 11px 20px;
+            background: #f1f1f1;
+            color: #444;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+
+        .clear-search:hover {
+            background: #e2e2e2;
         }
 
         .no-results {
@@ -195,13 +226,17 @@
 
         <button type="submit">Search Donors</button>
 
+        <a href="{{ url('/find-donor') }}" class="clear-search">
+            Clear Search
+        </a>
+
     </form>
 
     @if (isset($donors))
 
         <div class="results">
 
-            <h2>Search Results ({{ $donors->count() }})</h2>
+            <h2>Search Results ({{ $donors->total() }})</h2>
 
             @forelse ($donors as $donor)
 
@@ -235,6 +270,8 @@
                 </div>
 
             @endforelse
+
+            {{ $donors->links() }}
 
         </div>
 

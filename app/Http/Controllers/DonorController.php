@@ -94,21 +94,27 @@ class DonorController extends Controller
             'location' => 'nullable|string|max:255',
         ]);
 
-        if (empty($validated['blood_group']) && empty($validated['location'])) {
+        $bloodGroup = $validated['blood_group'] ?? null;
+        $location = trim($validated['location'] ?? '');
+
+        if (!$bloodGroup && $location === '') {
             return view('find-donor');
         }
 
         $query = Donor::where('is_available', true);
 
-        if (!empty($validated['blood_group'])) {
-            $query->where('blood_group', $validated['blood_group']);
+        if ($bloodGroup) {
+            $query->where('blood_group', $bloodGroup);
         }
 
-        if (!empty($validated['location'])) {
-            $query->where('location', 'LIKE', '%' . $validated['location'] . '%');
+        if ($location !== '') {
+            $query->whereRaw(
+                'LOWER(location) LIKE ?',
+                ['%' . strtolower($location) . '%']
+            );
         }
 
-        $donors = $query->get();
+        $donors = $query->orderBy('full_name')->paginate(10);
 
         return view('find-donor', compact('donors', 'validated'));
     }
